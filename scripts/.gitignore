@@ -1,0 +1,23 @@
+# Ignore virtual environments
+venv/
+.env
+
+# Ignore system and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Ignore data files (optional - they’re large)
+data_raw/
+csv_by_symbol/
+cleaned_csv/
+
+# Ignore archive and config
+*.rar
+*.zip
+*.yaml
+
+# Ignore VS Code settings
+.vscode/
